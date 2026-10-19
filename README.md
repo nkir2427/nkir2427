@@ -52,9 +52,9 @@ You’ll find:
 
 ## 🔗 Connect With Me
 I regularly share my learning journey, progress updates, and professional insights on LinkedIn.
-
+### Let's stay in touch!:
 👉 **LinkedIn:**  
-[[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)](https://www.linkedin.com/in/nadeeka-kiringoda-92634099/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nadeeka-kiringoda)
 
 ---
 
