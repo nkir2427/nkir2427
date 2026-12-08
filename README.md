@@ -54,30 +54,6 @@ automation, storage services, and scalable data processing.
 
 ---
 
-## 🔭 What I’m Currently Working On
-
-Industrial
-- **KodeKloud – 100 Days of Cloud (AWS & Azure)**
-- Hands-on cloud labs and real-world simulations
-- Refreshing and strengthening cloud fundamentals gained from **6+ years of industry experience**
-
-- Academic
-- Phd Projects 
-
----
-
-## 📘 About This GitHub
-This GitHub serves as:
-- a **personal learning journal**
-- a **technical portfolio** showcasing hands-on data engineering  work
-- a place to document **practical tasks, configurations, and learnings**
-
-You’ll find:
-- AWS & Azure exercises  
-- Step-by-step explanations  
-- Screenshots and CLI outputs  
-- Notes and key takeaways from each task
-
 ## 🌱 Currently Learning
 
 - AWS Data Engineering
